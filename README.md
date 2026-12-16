@@ -8,15 +8,15 @@ The project accompanies research on **stabilizer-state discrimination**, focusin
 
 Three-qubit Pauli operators are represented by binary vectors
 
-\[
-p=(x_1,x_2,x_3\mid z_1,z_2,z_3)\in\mathbb F_2^6.
-\]
+$$
+p=(x_1,x_2,x_3\mid z_1,z_2,z_3)\in\mathbb{F}_2^6.
+$$
 
 The binary symplectic product is defined as
 
-\[
-[p,r]_s=x\cdot z'+z\cdot x'\pmod 2.
-\]
+$$
+[p,r]_s=x\cdot z'+z\cdot x'\pmod{2}.
+$$
 
 For each pair of stabilizer states, the notebook constructs the common stabilizer subspace and the corresponding pairwise obstruction set. It then evaluates the cross-pair covering condition for every unordered nontrivial bipartition of the eight-state basis.
 
@@ -37,10 +37,13 @@ All 91 partitions of types 3+5 and 4+4 satisfy the cross-pair covering condition
 
 ```text
 stabilizer-state-discrimination/
+│
 ├── Computational Verification of Stabilizer-Restricted Data Hiding.ipynb
+│
 ├── results/
 │   ├── all_partition_results.csv
 │   └── covering_summary.csv
+│
 ├── requirements.txt
 ├── .gitignore
 ├── LICENSE
@@ -68,19 +71,29 @@ Launch Jupyter Notebook:
 jupyter notebook
 ```
 
-Open the notebook and execute all cells to reproduce the computational results.
+Open the computational verification notebook and execute all cells to reproduce the results.
 
 ## Reproducibility
 
-The notebook uses Python, NumPy, Pandas, and Matplotlib.
+The notebook uses:
 
-The CSV files in `results/` contain the complete partition-level results and the aggregated summary.
+- Python
+- NumPy
+- Pandas
+- Matplotlib
+- Jupyter Notebook
 
-The numerical calculations use floating-point state-vector representations, with tolerances for numerical comparisons. The Pauli-label and symplectic calculations are performed over binary vectors.
+The CSV files in the `results/` directory contain the complete partition-level results and the aggregated summary.
 
-## Scope
+The state-vector calculations use floating-point complex arrays, with numerical tolerances for normalization, orthogonality, and stabilizer-eigenvalue checks. Pauli labels and symplectic calculations are evaluated using binary vectors.
 
-This repository verifies the finite computational enumeration for the specified eight-state, three-qubit stabilizer basis. It supplements, but does not replace, the analytical proofs in the accompanying research work.
+## Scope and Limitations
+
+This repository verifies the finite computational enumeration for the specified eight-state, three-qubit stabilizer basis.
+
+It supplements, but does not replace, the analytical proofs of the mathematical results established in the accompanying research work.
+
+The computational verification is restricted to the stated finite-dimensional example and does not independently establish the general mathematical covering criterion.
 
 ## License
 

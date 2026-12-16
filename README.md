@@ -1,4 +1,5 @@
 # Computational Verification of Stabilizer-Restricted Data Hiding
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/subhransudey/stabilizer-state-discrimination/blob/main/Computational%20Verification%20of%20Stabilizer-Restricted%20Data%20Hiding.ipynb)
 
 This repository contains the computational implementation and numerical verification of the cross-pair covering results for an eight-state, three-qubit stabilizer basis.
 

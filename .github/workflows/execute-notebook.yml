@@ -53,4 +53,6 @@ jobs:
             exit 0
           fi
           git commit -m "Execute notebook and publish computational outputs"
+          git fetch origin main
+          git rebase origin/main
           git push

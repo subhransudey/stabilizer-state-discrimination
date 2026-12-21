@@ -1,0 +1,2 @@
+Partition class,Search depth,Finite-horizon success lower bound,First measurement label,Memoized nodes,Status
+All five representatives,3,,,,not run by default: depth-3 adaptive tree search is computationally expensive

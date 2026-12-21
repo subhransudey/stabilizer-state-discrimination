@@ -1,6 +1,6 @@
-partition_type,number_of_partitions,covered_nonzero_pauli_labels,cross_pair_covering,internal_group_covering_status,reference_optimal_success_probability
-1+7,8,56/63,No,not_applicable,1
-2+6,28,62/63,No,not_applicable,1
-3+5,56,63/63,Yes,not_applicable,7/8
-4+4 (a),28,63/63,Yes,both_groups_cover,13/16
-4+4 (b),7,63/63,Yes,neither_group_covers,3/4
+Partition type,Number of partitions,Covered nonzero Pauli labels,Cross-pair covering,Reference optimal success probability
+1+7,8,56/63,No,1
+2+6,28,62/63,No,1
+3+5,56,63/63,Yes,7/8
+4+4 (a),28,63/63,Yes,13/16
+4+4 (b),7,63/63,Yes,3/4

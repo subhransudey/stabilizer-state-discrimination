@@ -1,4 +1,4 @@
-partition_type,number_of_partitions,covered_nonzero_pauli_labels,cross_pair_covering
+Partition type,Number of partitions,Covered nonzero Pauli labels,Cross-pair covering
 1+7,8,56/63,No
 2+6,28,62/63,No
 3+5,56,63/63,Yes

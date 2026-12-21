@@ -1,9 +1,11 @@
 # Computational results
 
-This directory stores the partition-level outputs and the primary five-class summary.
+This directory contains the committed data supporting the five-class partition analysis.
 
-- `all_partition_results.csv`: existing partition-level output from the original covering calculation.
-- `covering_summary.csv`: aggregated covering summary, now organized by the five partition classes.
-- `primary_five_class_table.csv`: primary five-class classification, including the reference optimal-success values.
+- `all_partition_results.csv`: all 127 unordered nontrivial bipartitions, including the two group-internal covering tests for the 4+4 partitions and the cross-pair covering result.
+- `covering_summary.csv`: the five-class aggregate covering summary.
+- `primary_five_class_table.csv`: the primary five-class table, including the reference success probabilities.
 
-The probabilities in the primary table are marked as reference values. A finite-depth adaptive Pauli-measurement search produces achievable lower bounds; it does not establish unrestricted optimality without a completeness argument. Regenerate partition-level outputs by executing the notebook from top to bottom.
+The success probabilities are reference values from the mathematical analysis. The notebook's adaptive Pauli-measurement search is finite-depth and reports achievable lower bounds unless a completeness proof establishes that the selected depth is sufficient.
+
+Execute the notebook from top to bottom to regenerate `all_partition_results.csv`, `primary_five_class_table.csv`, and `finite_horizon_measurement_search.csv`.
